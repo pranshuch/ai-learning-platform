@@ -11,7 +11,7 @@ A working learning system for understanding modern AI, from model internals thro
 - `recaps/` — short retrieval-practice summaries to revisit over time.
 - `questionnaires/` — quizzes and interview-style questions, with answers kept separate where useful.
 - `progress/` — a portable progress record.
-- `website/` — the study platform: original lesson material, system diagrams, lesson-by-lesson software engineering parallels, guided practice, personal notes, and progress tracking.
+- `website/` — the study platform: original lesson material, system diagrams, lesson-by-lesson software engineering parallels, guided practice, personal notes, progress tracking, and a dated Latest in AI page with primary-source links.
 - [`course-catalog.md`](course-catalog.md) — dated index of DeepLearning.AI catalog entries to prioritize and combine into a personal course.
 - [`course-content-map.md`](course-content-map.md) — first-pass topic grouping and coverage summaries for all catalog entries.
 
