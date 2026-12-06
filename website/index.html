@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta name="description" content="Study AI engineering through short visual lessons, one running project, and a learning path you can explore at your own pace.">
+  <title>AI Study Space · Learn by building</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ai-study-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{document.documentElement.dataset.theme='light'}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="learning-app">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="AI Study Space home"><span class="brand-mark">A</span><span>AI Study Space</span></a>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="header-tools"><span class="header-progress" id="header-progress"></span><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-symbol" aria-hidden="true">☾</span><span class="theme-label">Dark</span></button><button class="quiet-button" id="export-button" title="Export your progress">Export</button><button class="quiet-button" id="import-button" title="Import saved progress">Import</button><button class="quiet-button" id="reset-progress-button" title="Clear saved study progress">Reset progress</button><input id="import-file" type="file" accept="application/json" hidden></div>
+    </header>
+    <main class="workspace"><div id="app" class="content"></div></main>
+    <footer class="site-footer">AI STUDY SPACE <span>·</span> YOUR PROGRESS SAVES ON THIS DEVICE</footer>
+  </div>
+  <script src="study-material.js"></script>
+  <script src="study-visuals.js"></script>
+  <script src="study-parallels.js"></script>
+  <script src="study-resources.js"></script>
+  <script src="track-study-material.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

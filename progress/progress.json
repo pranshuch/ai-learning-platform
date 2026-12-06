@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "completedTopics": [],
+  "trackNotes": "Browser progress is stored in local storage. Export a JSON backup from the dashboard periodically."
+}
