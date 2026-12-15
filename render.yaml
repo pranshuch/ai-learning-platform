@@ -4,4 +4,4 @@ services:
     runtime: static
     buildCommand: node scripts/build-site.js
     staticPublishPath: dist
-    pullRequestPreviewsEnabled: true
+    pullRequestPreviewsEnabled: false
